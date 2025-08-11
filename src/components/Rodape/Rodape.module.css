@@ -1,13 +1,11 @@
-.footer {
-  display: flex;
-  justify-content: center;
-  background-color: var(--preto);
-  text-align: center;
-  padding: 2em 0;
+.rodape {
+    display: flex;
+    justify-content: center;
+    background-color: var(--preto);
 }
 
-.footer p {
-  font-weight: 400;
+.rodape p {
+    font-weight: 400;
     font-size: 18px;
     color: var(--branco);
 }
